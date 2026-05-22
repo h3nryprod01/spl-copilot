@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+web/node_modules/
+web/.next/
+.next/
+
+# macOS
+.DS_Store
+
+# Local agent/editor config
+.claude/
